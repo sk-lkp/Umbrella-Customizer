@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Umbrella Customizer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-blue">
+  <main class="container">
+    <section class="left">
+      <div class="umbrella-stage" id="umbrellaStage">
+        <img id="umbrella" src="assets/Blue umbrella.png" alt="umbrella" draggable="false" />
+        <img id="logo" src="" alt="Logo preview" draggable="false" style="display:none;" />
+        <div class="target-hint">Logo will be added here</div>
+      </div>
+      <p class="note">Upload a logo, then drag it to position. Use the slider to resize.</p>
+    </section>
+
+    <aside class="right">
+      <h1>Custom Umbrella</h1>
+
+      <div class="swatches">
+        <button class="swatch" data-color="pink" title="Pink" style="background:#f04da0"></button>
+        <button class="swatch active" data-color="blue" title="Blue" style="background:#12a7d8"></button>
+        <button class="swatch" data-color="yellow" title="Yellow" style="background:#ffd24d"></button>
+      </div>
+
+      <h3>Customize your umbrella</h3>
+      <p class="caption">Upload a logo for an instant preview. PNG or JPG (max 5MB).</p>
+
+      <div class="controls">
+        
+        <input id="upload" type="file" accept="image/png, image/jpeg" />
+        <button id="uploadBtn" class="primary">Upload Logo</button>
+      </div>
+
+      <p class="file-info">
+        <span id="fileName">No logo selected</span>
+        <span id="uploadError" class="error"></span>
+      </p>
+
+      <div class="controls extra">
+        <label>Size: <input id="sizeRange" type="range" min="20" max="300" value="120" /></label>
+        <label>Opacity: <input id="opacityRange" type="range" min="20" max="100" value="100" /></label>
+        <button id="reset" class="secondary">Reset</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
